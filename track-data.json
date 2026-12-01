@@ -47,8 +47,8 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,预计11月27号开船。",
-          "statusEn": "Goods were loaded into the container.ETD: 11.27",
+          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC.",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
