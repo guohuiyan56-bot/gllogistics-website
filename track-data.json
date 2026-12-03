@@ -198,7 +198,8 @@
           "noteEn": ""
         }
       ],
-      "createdAt": "2026-10-01 00:04"
+      "createdAt": "2026-10-01 00:04",
+      "done": true
     },
     {
       "code": "26Q-2 GSC-GREENLINE+EURO PACIFIC PTE LIMITED",
@@ -248,7 +249,7 @@
         {
           "date": "2026-09-30",
           "dateEn": "2026-09-30",
-          "statusZh": "船舶已从南沙港开船，于 10 月 17 日抵达斐济。",
+          "statusZh": "船舶已从南沙港开船，于 10 月 23日抵达斐济。",
           "statusEn": "The vessel has departed from Nansha Port. ATA Fiji : 23th October.",
           "locationZh": "",
           "locationEn": "",
@@ -277,8 +278,8 @@
         {
           "date": "2026-09-30",
           "dateEn": "2026-09-30",
-          "statusZh": "船舶已从南沙港开船，预计 10 月 17 日抵达斐济。",
-          "statusEn": "The vessel has departed from Nansha Port. ETA Fiji : 17th October.",
+          "statusZh": "船舶已从南沙港开船，于 10 月 23 日抵达斐济。",
+          "statusEn": "The vessel has departed from Nansha Port. ATA Fiji : 23 October.",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
