@@ -153,8 +153,8 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物于 11 月 21 日装柜，",
-          "statusEn": " The goods were loaded on 21st Nov.",
+          "statusZh": "货物于 11 月 21 日装柜，预计12月1号开船，12月19号到达斐济。",
+          "statusEn": " The goods were loaded on 21st Nov.ETD:1st Dec.ETA:19 Dec.",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
@@ -165,6 +165,16 @@
           "dateEn": "2026-12-01",
           "statusZh": "货物被船公司甩柜，改配下一水船，预计开船时间：12 月 16 日，预计到港时间：1 月 3 日",
           "statusEn": "The shipment was rolled over by the shipping line to the next vessel. ETD: 16th Dec, ETA: 3rd Jan.",
+          "locationZh": "",
+          "locationEn": "",
+          "noteZh": "",
+          "noteEn": ""
+        },
+        {
+          "date": "",
+          "dateEn": "",
+          "statusZh": "",
+          "statusEn": "",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
