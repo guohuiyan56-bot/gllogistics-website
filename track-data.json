@@ -153,16 +153,25 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物于 11 月 21 日装柜，12 月 1 日开船，于12月23号到达斐济。",
-          "statusEn": " The goods were loaded on 21st Nov, ATD: 1st Dec.A TA：23 Dec.",
+          "statusZh": "货物于 11 月 21 日装柜，货物被船公司甩柜，改配下一水船，预计开船时间：12 月 16 日，预计到港时间：1 月 3 日",
+          "statusEn": " The goods were loaded on 21st Nov,The shipment was rolled over by the shipping line to the next vessel. ETD: 16th Dec, ETA: 3rd Jan.",
+          "locationZh": "",
+          "locationEn": "",
+          "noteZh": "",
+          "noteEn": ""
+        },
+        {
+          "date": "",
+          "dateEn": "",
+          "statusZh": "",
+          "statusEn": "",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
           "noteEn": ""
         }
       ],
-      "createdAt": "2026-11-30 18:35",
-      "done": false
+      "createdAt": "2026-11-30 18:35"
     },
     {
       "code": "26V-7 GREENLINE+SUNDRESS PTE LTD",
