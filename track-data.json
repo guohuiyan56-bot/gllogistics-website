@@ -1,6 +1,25 @@
 {
   "entries": [
     {
+      "code": "26X-14 GREENLINE+SUNDRESS PTE LTD",
+      "updated": "2026-12-17",
+      "infoZh": "",
+      "infoEn": "",
+      "events": [
+        {
+          "date": "2026-12-10",
+          "dateEn": "2026-12-10",
+          "statusZh": " 货物已装柜,预计于2026年12月29号开船，预计2027年1月6号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ETD: 29 DEC 2026，ETA:6 Jan 2027.",
+          "locationZh": "",
+          "locationEn": "",
+          "noteZh": "",
+          "noteEn": ""
+        }
+      ],
+      "createdAt": "2026-12-17 19:25"
+    },
+    {
       "code": "26V-6 GREENLINE+A DVD ENTERTAINMENT",
       "updated": "2026-12-03",
       "infoZh": "",
@@ -116,9 +135,9 @@
     },
     {
       "code": "VOLCANO PARTS ESTABLISHMENT",
-      "updated": "2026-11-30",
-      "infoZh": "",
-      "infoEn": "",
+      "updated": "2026-12-8",
+      "infoZh": "清关结束，等待派送",
+      "infoEn": "Saudi custom clearance is finiished,waiting for delivery to consignee",
       "events": [
         {
           "date": "2026-11-27",
@@ -192,8 +211,8 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
-          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC.",
+          "statusZh": "货物已装柜,已于11月29号开船，预计12月24号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:24 DEC.",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
