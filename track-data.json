@@ -44,16 +44,6 @@
           "locationEn": "",
           "noteZh": "",
           "noteEn": ""
-        },
-        {
-          "date": "",
-          "dateEn": "",
-          "statusZh": "",
-          "statusEn": "",
-          "locationZh": "",
-          "locationEn": "",
-          "noteZh": "",
-          "noteEn": ""
         }
       ],
       "createdAt": "2026-12-31 02:03"
@@ -1965,15 +1955,16 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
-          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC. 2026-11-23",
+          "statusZh": "货物已装柜,已于11月29号开船，12月28号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ATA:28 DEC 2026",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
           "noteEn": ""
         }
       ],
-      "createdAt": "2026-12-03 18:30"
+      "createdAt": "2026-12-03 18:30",
+      "done": false
     },
     {
       "code": "26V-5 GREENLINE+EXCLUSIVE MART",
@@ -1984,15 +1975,16 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
-          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC. 2026-11-23",
+          "statusZh": "货物已装柜,已于11月29号开船，12月23号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ATA:28 DEC",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
           "noteEn": ""
         }
       ],
-      "createdAt": "2026-12-03 18:29"
+      "createdAt": "2026-12-03 18:29",
+      "done": false
     },
     {
       "code": "26V-4 GREENLINE+MODERN GLASS",
@@ -2003,15 +1995,16 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
-          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC. 2026-11-23",
+          "statusZh": "货物已装柜,已于11月29号开船，12月23号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ATA:28 DEC",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
           "noteEn": ""
         }
       ],
-      "createdAt": "2026-12-03 18:29"
+      "createdAt": "2026-12-03 18:29",
+      "done": false
     },
     {
       "code": "26V-3 GREENLINE+REMINGTON PTE LIMITED",
@@ -2022,15 +2015,16 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
-          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC. 2026-11-23",
+          "statusZh": "货物已装柜,已于11月29号开船，12月23号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ATA:28 DEC",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
           "noteEn": ""
         }
       ],
-      "createdAt": "2026-12-03 18:28"
+      "createdAt": "2026-12-03 18:28",
+      "done": false
     },
     {
       "code": "26V-2  GREENLINE+ST1",
@@ -2041,8 +2035,8 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
-          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC. 2026-11-23",
+          "statusZh": "货物已装柜,已于11月29号开船，12月23号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ATA:28 DEC",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
@@ -2060,15 +2054,16 @@
         {
           "date": "2026-11-21",
           "dateEn": "2026-11-21",
-          "statusZh": "货物已装柜,已于11月29号开船，预计12月19号到达斐济。",
-          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ETA:19 DEC. 2026-11-23",
+          "statusZh": "货物已装柜,已于11月29号开船，12月23号到达斐济。",
+          "statusEn": "Goods were loaded into the container.ATD: 29 NOV，ATA:28 DEC",
           "locationZh": "",
           "locationEn": "",
           "noteZh": "",
           "noteEn": ""
         }
       ],
-      "createdAt": "2026-12-03 18:27"
+      "createdAt": "2026-12-03 18:27",
+      "done": false
     },
     {
       "code": "VOLCANO PARTS ESTABLISHMENT",
